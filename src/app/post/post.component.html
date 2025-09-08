@@ -1,0 +1,22 @@
+@if (item) {
+  <main>
+    <aside>
+      <app-share-button [title]="item.title.rendered" [url]="item.link"></app-share-button>
+    </aside>
+    <div class="post">
+      <h1 class="post__title" [innerHTML]="item.title.rendered"></h1>
+      <p class="post__date">
+        {{ item.date | date: "dd/MM/YYYY" }}
+      </p>
+      <picture>
+        <img
+          class="post__featured-image"
+          src="{{ item._embedded['wp:featuredmedia'][0].media_details.sizes['full'].source_url }}"
+          alt=""
+        />
+      </picture>
+      <div class="post__texto-destaque" [innerHTML]="item.excerpt.rendered"></div>
+      <div class="post__conteudo" [innerHTML]="item.content.rendered"></div>
+    </div>
+  </main>
+}

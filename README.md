@@ -45,3 +45,23 @@ Seja criativo, construa um layout pensando no usuário final, e sinta-se a vonta
 1. Efetue o fork deste repositório e crie um branch com o seu nome e sobrenome. (exemplo: fulano-dasilva);
 1. Após finalizar o desafio, crie um Pull Request;
 1. Aguarde algum contribuidor realizar o code review;
+
+---
+
+# desafio-apiki
+
+## Como executar o projeto
+
+Primeiramente, clone o projeto e acesse seu diretório:
+
+```
+git clone https://github.com/rafael-r-bento/desafio-apiki.git
+cd desafio-apiki/
+```
+
+Então, proceda com os comandos seguintes para baixar as dependências e executar o projeto localmente:
+
+```
+npm install
+ng serve
+```

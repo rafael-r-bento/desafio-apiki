@@ -1,0 +1,63 @@
+@media only screen and (min-width: 1190px) {
+  .share {
+    position: relative;
+    display: inline-block;
+  }
+
+  .share-button {
+    background-color: black;
+    color: white;
+    padding: 12px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    width: 48px;
+    height: 48px;
+    text-align: right;
+    font-family: "PT_Root_UI", Arial, sans-serif;
+  }
+
+  .share-button__icon {
+    width: 24px;
+    height: 24px;
+    pointer-events: none;
+  }
+
+  .share-content {
+    display: none;
+    position: absolute;
+    background-color: #f1f1f1;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+    width: 100%;
+    overflow: auto;
+  }
+
+  .share-anchor {
+    color: black;
+    padding: 12px 16px;
+    height: 1.5em;
+    text-decoration: none;
+    display: block;
+  }
+
+  .share-anchor:hover {
+    background-color: #ddd;
+  }
+
+  .share-anchor__text {
+    vertical-align: middle;
+  }
+
+  .share-anchor__icon {
+    float: right;
+    height: 100%;
+    vertical-align: middle;
+  }
+
+  .share-content--show {
+    display: block;
+  }
+}

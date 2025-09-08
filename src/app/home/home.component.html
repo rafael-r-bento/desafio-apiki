@@ -1,0 +1,52 @@
+<main>
+  <div class="container">
+    @for (item of items; track item.id) {
+      <div class="list-item">
+        <div class="list-item__column-text">
+          <div class="list-item__row">
+            <a
+              class="list-item__title"
+              routerLink="/{{ item.slug }}"
+              routerLinkActive="active"
+              ariaCurrentWhenActive="page"
+              [innerHTML]="item.title.rendered"
+            >
+            </a>
+          </div>
+          @if (item._embedded["author"][0].name) {
+            <div class="list-item__row list-item__row--align-end">
+              <span>Por: {{ item._embedded["author"][0].name }}</span>
+            </div>
+          }
+        </div>
+        <div class="list-item__column-image">
+          <div class="list-item__row">
+            <div class="list-item__image-container">
+              <a
+                class="list-item__anchor"
+                routerLink="/{{ item.slug }}"
+                routerLinkActive="active"
+                ariaCurrentWhenActive="page"
+              >
+                <picture>
+                  @if (item._embedded["wp:featuredmedia"]) {
+                    <img
+                      class="list-item__image"
+                      src="{{ item._embedded['wp:featuredmedia'][0].media_details.sizes['medium'].source_url }}"
+                      alt=""
+                    />
+                  } @else {
+                    <img class="list-item__image" src="placeholder.png" alt="" />
+                  }
+                </picture>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    }
+    @if (showLoadButton) {
+      <div class="load-posts-btn" (click)="showPosts()" (keypress)="showPosts()" tabindex="0">Carregar mais...</div>
+    }
+  </div>
+</main>
