@@ -1,11 +1,12 @@
 import { Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { HttpResponse } from '@angular/common/http';
+import { NbButton, NbCard, NbCardHeader, NbCardTitle, NbCardDescription, NbCardContent, NbSplit, NbStack } from '@ng-brutalism/ui';
 import { Post, PostsService } from '../posts.service';
 
 @Component({
   selector: 'app-home',
-  imports: [RouterLink],
+  imports: [RouterLink, NbButton, NbCard, NbCardHeader, NbCardTitle, NbCardDescription, NbCardContent, NbSplit, NbStack],
   templateUrl: './home.component.html',
   styleUrl: './home.component.css',
   providers: [PostsService],
