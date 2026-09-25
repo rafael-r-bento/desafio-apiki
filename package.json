@@ -6,7 +6,7 @@
     "start": "npm run prettier:write && npm run lint && ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test",
+    "test": "ng test --watch=false --source-map=true --browsers=ChromeHeadlessNoSandbox --code-coverage=true",
     "prettier:write": "npx prettier --write src/",
     "prettier:check": "npx prettier --check src/",
     "lint": "ng lint"
